@@ -1,10 +1,12 @@
 name = "piketao-sub2"
-pages_build_output_dir = "."
+main = "_worker.js"
 compatibility_date = "2025-11-04"
+keep_vars = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "3c79d45f85cc4ad1b7b7618ff53b66f6"
+
 
 
 
